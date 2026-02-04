@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview - My Custom Skin</title>
+
+    <!-- Pretendard Font -->
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+    <link rel="stylesheet" href="./style.css">
+
+    <style>
+        /* Preview Only Mock Styles */
+        body {
+            background-color: #f4f4f4;
+        }
+    </style>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body id="tt-body-page">
+    <div id="dkWrap" class="wrap_skin">
+
+        <!-- Header (Sidebar) -->
+        <div id="dkHead" role="banner" class="area_head">
+            <h1 class="screen_out">Demo Blog</h1>
+
+            <button type="button" class="btn_cate">
+                <span class="icon_menu"></span>
+            </button>
+
+            <div class="area_search">
+                <button type="button" class="btn_search">
+                    <span class="icon_search"></span>
+                </button>
+                <div class="frm_search box_search">
+                    <fieldset>
+                        <input type="text" class="tf_search" placeholder="Search" value="">
+                    </fieldset>
+                </div>
+            </div>
+
+            <div class="area_profile">
+                <div class="tit_post">
+                    <a href="#" class="link_post">Demo Blog</a>
+                </div>
+                <span class="thumb_profile">
+                    <img src="https://picsum.photos/200" class="img_profile" alt="Profile">
+                </span>
+                <span class="txt_profile">Designed by AI</span>
+            </div>
+
+            <!-- Added Navigation for Preview -->
+            <div class="area_sub">
+                <div class="area_navi">
+                    <div class="tt_category">
+                        <a href="#" class="link_tit">Category</a>
+                        <ul class="category_list">
+                            <li><a href="#">Tech (25)</a></li>
+                            <li><a href="#">Life (10)</a></li>
+                            <li><a href="#">Travel (5)</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="hide">
+
+        <!-- Content -->
+        <div id="dkContent" class="cont_skin" role="main">
+            <div id="cMain">
+
+                <!-- Article Area -->
+                <div id="mArticle" class="article_skin">
+
+                    <!-- Permalink View Mock -->
+                    <div class="area_title">
+                        <strong class="tit_category"><a href="#">Tech</a></strong>
+                        <h3 class="tit_post">티스토리 스킨 리뉴얼 테스트 포스팅</h3>
+                        <span class="info_post">Dev User <span class="txt_bar"></span> 2024. 05. 20</span>
+                    </div>
+
+                    <div class="area_view" id="article-view">
+                        <p>이 페이지는 <strong>티스토리 치환자 없이</strong> 로컬에서 디자인을 확인하기 위한 미리보기(Preview) 페이지입니다.</p>
+
+                        <h2>1. 헤더 스타일 예시</h2>
+                        <p>본문 폰트는 <code>Pretendard</code>가 적용되어 있어 아주 깔끔하게 보입니다. 가독성을 위해 줄간격(Line-height)은 1.6~1.8 정도로
+                            설정했습니다.</p>
+
+                        <blockquote>
+                            이 부분은 인용구(Blockquote) 스타일입니다. 좌측에 포인트 컬러 라인이 들어가서 눈에 띕니다.
+                        </blockquote>
+
+                        <h3>2. 이미지 스타일</h3>
+                        <p>아래는 본문 이미지 예시입니다. 모서리를 둥글게 처리하여 부드러운 느낌을 주었습니다.</p>
+                        <figure class="imageblock alignCenter">
+                            <img src="https://picsum.photos/800/400" alt="Random Image">
+                            <figcaption>이미지 캡션 예시</figcaption>
+                        </figure>
+
+                        <h3>3. 리스트 스타일</h3>
+                        <ul>
+                            <li>순서 없는 리스트 아이템 1</li>
+                            <li>순서 없는 리스트 아이템 2</li>
+                            <li>순서 없는 리스트 아이템 3</li>
+                        </ul>
+
+                        <p>여기까지가 본문 미리보기입니다.</p>
+                    </div>
+
+                    <div class="area_etc">
+                        <dl class="list_tag">
+                            <dt>Tags</dt>
+                            <dd>
+                                <a href="#" class="link_tag">#Tistory</a>
+                                <a href="#" class="link_tag">#Skin</a>
+                                <a href="#" class="link_tag">#Design</a>
+                            </dd>
+                        </dl>
+                    </div>
+
+                    <!-- Related Articles -->
+                    <div class="area_related">
+                        <strong class="tit_related">'Tech' Related Articles</strong>
+                        <ul class="list_related" style="display: flex; gap: 20px; margin-top: 15px;">
+                            <li style="width: 33%;">
+                                <a href="#" class="link_related" style="display: block;">
+                                    <span class="thumb_related"
+                                        style="display: block; height: 150px; background: #eee; border-radius: 8px; overflow: hidden; margin-bottom: 10px;">
+                                        <img src="https://picsum.photos/300/200?random=1"
+                                            style="width: 100%; height: 100%; object-fit: cover;">
+                                    </span>
+                                    <span class="txt_related"
+                                        style="display: block; font-weight: bold; margin-bottom: 5px;">관련 글 제목 1</span>
+                                    <span class="date_related" style="font-size: 12px; color: #888;">2024.05.10</span>
+                                </a>
+                            </li>
+                            <li style="width: 33%;">
+                                <a href="#" class="link_related" style="display: block;">
+                                    <span class="thumb_related"
+                                        style="display: block; height: 150px; background: #eee; border-radius: 8px; overflow: hidden; margin-bottom: 10px;">
+                                        <img src="https://picsum.photos/300/200?random=2"
+                                            style="width: 100%; height: 100%; object-fit: cover;">
+                                    </span>
+                                    <span class="txt_related"
+                                        style="display: block; font-weight: bold; margin-bottom: 5px;">관련 글 제목 2</span>
+                                    <span class="date_related" style="font-size: 12px; color: #888;">2024.05.08</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- // Article Area -->
+
+            </div>
+        </div>
+
+        <div id="dkFoot" role="contentinfo" class="area_foot">
+            <small class="info_copyright">
+                Blog is powered by kakao / Designed by My Custom Skin (Preview Mode)
+            </small>
+        </div>
+    </div>
+</body>
+
+</html>
